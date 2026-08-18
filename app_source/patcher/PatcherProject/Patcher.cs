@@ -31,7 +31,7 @@ class WingspanPatcher
         if (appDirs.Length == 0)
             throw new Exception("No Wingspan version found in:\n" + wingspanDir + "\n\nTry reinstalling Wingspan.");
 
-        string mainJs = Path.Combine(appDirs[0], "resources", "app", "main.js");
+        string mainJs = Path.Combine(appDirs[0], "resources", "app", "app", "main.js");
 
         if (!File.Exists(mainJs))
             throw new Exception("Cannot find main.js at:\n" + mainJs + "\n\nThe app may not be fully installed. Try reinstalling Wingspan.");
