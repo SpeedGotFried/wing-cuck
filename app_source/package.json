@@ -1,0 +1,95 @@
+{
+  "name": "Wingspan",
+  "version": "3.0.1",
+  "description": "An app for accessing educational content, tracking progress and engaging with interactive learning materials.",
+  "main": "./app/main.js",
+  "scripts": {
+    "start": "npm run tsbuild && npm run startelectron",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "package": "electron-forge package",
+    "make": "npm run tsbuild && electron-forge make",
+    "startelectron": "electron-forge start",
+    "prepare": "husky install",
+    "tsbuild": "tsc --noEmit && node build.js",
+    "build": "node build-universal-complete.js",
+    "postinstall": "electron-rebuild",
+    "generate": "node generate-app/generate-app.js"
+  },
+  "build": {
+    "asar": true,
+    "asarUnpack": [
+      "node_modules/**/*.node"
+    ],
+    "appId": "com.infosys.eta.wingspan",
+    "productName": "Infosys Wingspan",
+    "buildVersion": "2.4",
+    "copyright": "Copyright © 2025 Infosys",
+    "files": [
+      "app/**/*",
+      "node_modules/**/*",
+      "package.json"
+    ],
+    "mac": {
+      "target": [
+        {
+          "target": "mas",
+          "arch": "universal"
+        }
+      ],
+      "type": "distribution",
+      "hardenedRuntime": false,
+      "category": "public.app-category.education",
+      "icon": "icons/icon",
+      "entitlements": "build/entitlements.mas.plist",
+      "entitlementsInherit": "build/entitlements.mas.inherit.plist",
+      "provisioningProfile": "build/Wingspan_Mac_Appstore.provisionprofile",
+      "minimumSystemVersion": "12.0",
+      "identity": "Infosys Technologies Limited (MXY4DZWRTX)"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "icons/icon"
+    }
+  },
+  "husky": {
+    "hooks": {
+      "pre-commit": "npm run tsbuild"
+    }
+  },
+  "keywords": [
+    "Wingspan"
+  ],
+  "author": "Infosys Limited",
+  "license": "ISC",
+  "devDependencies": {
+    "@electron-forge/cli": "^7.8.2",
+    "@electron-forge/maker-deb": "^7.8.2",
+    "@electron-forge/maker-dmg": "^7.8.2",
+    "@electron-forge/maker-pkg": "^7.8.2",
+    "@electron-forge/maker-rpm": "^7.8.2",
+    "@electron-forge/maker-squirrel": "^7.8.2",
+    "@electron-forge/maker-zip": "^7.8.2",
+    "@electron-forge/plugin-auto-unpack-natives": "^7.8.2",
+    "@electron/rebuild": "^4.0.1",
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/crypto-js": "^4.2.2",
+    "electron": "^37.2.4",
+    "electron-builder": "^26.0.12",
+    "esbuild": "^0.27.7",
+    "husky": "^9.1.7",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "axios": "^1.14.0",
+    "better-sqlite3": "^12.2.0",
+    "crypto": "^1.0.1",
+    "crypto-js": "^4.2.0",
+    "electron-dl": "^4.0.0",
+    "electron-log": "^5.4.1",
+    "electron-squirrel-startup": "^1.0.1",
+    "jszip": "^3.10.1",
+    "node-vm-detect": "^0.6.1",
+    "pkg": "^5.8.1",
+    "update-electron-app": "^3.1.1"
+  }
+}

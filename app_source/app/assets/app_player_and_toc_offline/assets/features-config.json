@@ -1,0 +1,343 @@
+}
+{
+  "goals": { "groups": { "none": ["Training Unit"] }, "enabled": false, "available": false },
+  "meridian": { "groups": { "none": ["Training Unit"] }, "enabled": false, "available": false },
+  "playlist": { "groups": { "none": ["Training Unit"] }, "enabled": false, "available": false },
+  "publicPlaylist": {
+    "groups": { "none": ["Training Unit"] },
+    "enabled": false,
+    "available": false
+  },
+  "qna": { "groups": { "none": ["Training Unit"] }, "enabled": false, "available": false },
+  "qnaPipeSanitizer": { "enabled": false, "available": false },
+  "skill_management": {
+    "roles": { "some": ["admin", "skill-manager"] },
+    "enabled": false,
+    "available": false
+  },
+  "social-announcements": { "enabled": false, "available": false },
+  "social_admin_feedback": {
+    "groups": { "none": ["Training Unit"] },
+    "enabled": false,
+    "available": false
+  },
+  "BLOGS": { "groups": { "none": ["Training Unit"] }, "enabled": false, "available": false },
+  "GamificationAdmin": {
+    "roles": { "some": ["gamification-config-admin"] },
+    "enabled": false,
+    "available": false
+  },
+  "PLAYLIST": { "groups": { "none": ["Training Unit"] }, "enabled": false, "available": false },
+  "QUESTION_AND_ANSWER": {
+    "groups": { "none": ["Training Unit"] },
+    "enabled": false,
+    "available": false
+  },
+  "activities-v2": {
+    "groups": { "some": ["6829b0d8-4428-45bf-8c3b-ba3b36514262"] },
+    "enabled": false,
+    "available": false
+  },
+  "blogs": { "groups": { "none": ["Training Unit"] }, "enabled": false, "available": false },
+  "chat-bot": { "groups": { "none": ["Training Unit"] }, "enabled": false, "available": false },
+  "commonGoals": { "groups": { "none": ["Training Unit"] }, "enabled": false, "available": false },
+  "contentAssignmentV2": { "enabled": false, "available": false },
+  "contentFeedback": {
+    "groups": { "none": ["Training Unit"] },
+    "enabled": false,
+    "available": false
+  },
+  "disscussionForumTRPU": {
+    "groups": { "none": ["Training Unit"] },
+    "enabled": false,
+    "available": false
+  },
+  "gamificationBadges": { "enabled": false, "available": false },
+  "hideBadgeShare": { "enabled": false, "available": false },
+  "socialMediaWhatsappShare": { "enabled": false, "available": false },
+  "STREAMS": {
+    "enabled": false,
+    "available": false,
+    "groups": { "some": ["6d1d005b-d081-4209-9c67-850a7783cf92"] }
+  },
+  "NAVIGATOR": { "enabled": false, "available": false, "allowForDeviceWidth": { "minWidth": 600 } },
+  "AGM_Moderator": { "enabled": false, "available": false },
+  "LAB_42_SCHEDULO": { "enabled": false, "available": false },
+  "LEARNING_ANALYTICS": {
+    "roles": { "some": ["analytics", "admin"] },
+    "enabled": false,
+    "available": false
+  },
+  "LexCerti": { "enabled": false, "available": false },
+  "REGISTRATION_APPROVAL": { "enabled": false, "available": false },
+  "SKAVA_ADMIN": { "enabled": false, "available": false },
+  "SOCIAL_ADMIN": {
+    "roles": { "some": ["admin", "social-admin"] },
+    "enabled": false,
+    "available": false
+  },
+  "accountClosure": { "enabled": false, "available": false },
+  "activities": { "enabled": false, "available": false },
+  "auto-height-banner": { "enabled": false, "available": false },
+  "basic-ck-editor": { "enabled": false, "available": false },
+  "bemyapp": { "enabled": false, "available": false },
+  "AGM_Panelist": { "enabled": false, "available": false },
+  "AGM_Reviewer": { "enabled": false, "available": false },
+  "ASSESSMENT-ADMIN": { "enabled": false, "available": false },
+  "CONFIG_ADMIN": { "enabled": false, "available": false },
+  "CONTENT_ASSIGNMENT": { "enabled": false, "available": false },
+  "CREATE_KONNECT": { "enabled": false, "available": false },
+  "adminFeatureAnnouncement": {
+    "roles": { "some": ["admin", "announcement-admin"] },
+    "enabled": false,
+    "available": false
+  },
+  "adminFeatureInfyTQCity": { "enabled": false, "available": false },
+  "androidDownload": { "enabled": false, "available": false },
+  "announcementPipeSanitizer": { "enabled": false, "available": false },
+  "announcements": { "enabled": false, "available": false },
+  "authoring": {
+    "roles": {
+      "some": [
+        "content-creator",
+        "channel-creator",
+        "ka-creator",
+        "editor",
+        "admin",
+        "course-creator",
+        "learning-framework-creator",
+        "reviewer",
+        "publisher",
+        "blended-learning-course-admin",
+        "blended-learning-creator",
+        "author"
+      ]
+    },
+    "enabled": false,
+    "available": false
+  },
+  "authoringAllowCopyStructure": { "enabled": false, "available": false },
+  "blogInnerText": { "enabled": false, "available": false },
+  "calculate-badge": { "enabled": false, "available": false },
+  "can-reply-check": { "enabled": false, "available": false },
+  "catalog": { "enabled": false, "available": false },
+  "channelAnalytics": { "enabled": false, "available": false },
+  "check_for_minor": { "enabled": false, "available": false },
+  "ckEditorAnnouncement": { "enabled": false, "available": false },
+  "ckEditorDiscussionForum": { "enabled": false, "available": false },
+  "cohorts": { "enabled": false, "available": false },
+  "configs": { "enabled": false, "available": false },
+  "contactUs": { "enabled": false, "available": false },
+  "contentLike": { "enabled": false, "available": false },
+  "create": {
+    "roles": {
+      "some": [
+        "content-creator",
+        "channel-creator",
+        "ka-creator",
+        "editor",
+        "admin",
+        "course-creator",
+        "learning-framework-creator",
+        "blended-learning-course-admin",
+        "blended-learning-creator"
+      ]
+    },
+    "enabled": false,
+    "available": false
+  },
+  "create-konnect": { "enabled": false, "available": false },
+  "dealership_declare": { "enabled": false, "available": false },
+  "discussionForumInnerHtml": { "enabled": false, "available": false },
+  "discussionForumInnerText": { "enabled": false, "available": false },
+  "discussionForumPipeSanitizer": { "enabled": false, "available": false },
+  "disscussionForum": {
+    "groups": { "none": ["Training Unit"] },
+    "enabled": false,
+    "available": false
+  },
+  "downloadPdf": { "enabled": false, "available": false },
+  "downloadRequest": { "enabled": false, "available": false },
+  "editContent": { "enabled": false, "available": false },
+  "editContentAuthor": { "enabled": false, "available": false },
+  "embeddedFullScreen": { "enabled": false, "available": false },
+  "employer": { "enabled": false, "available": false },
+  "endTour": { "enabled": false, "available": false },
+  "epoch": { "enabled": false, "available": false },
+  "firstTimeInterestSetup": { "enabled": false, "available": false },
+  "firstTimeSetup": { "enabled": false, "available": false },
+  "flagEnabled": { "enabled": false, "available": false },
+  "forum-abstract": { "enabled": false, "available": false },
+  "forum-create-post-button-disbale-check": { "enabled": false, "available": false },
+  "forum-reply-select": { "enabled": false, "available": false },
+  "forumInnerHtml": { "enabled": false, "available": false },
+  "forum_create": { "enabled": false, "available": false },
+  "gno": { "enabled": false, "available": false },
+  "hash-tags-forum": { "enabled": false, "available": false },
+  "helpMenuXs": { "enabled": false, "available": false },
+  "helpNavBarMenu": { "enabled": false, "available": false },
+  "iap-code-editor": { "enabled": false, "available": false },
+  "interests": { "enabled": false, "available": false },
+  "iosDownload": { "enabled": false, "available": false },
+  "isInstructor": { "enabled": false, "available": false },
+  "jobSearch": { "enabled": false, "available": false },
+  "konnect": { "enabled": false, "available": false },
+  "learningTesting": { "enabled": false, "available": false },
+  "learning_history": {
+    "roles": { "some": ["admin", "my-analytics"] },
+    "enabled": false,
+    "available": false
+  },
+  "manageTests": { "enabled": false, "available": false },
+  "marketAccess": { "enabled": false, "available": false },
+  "max-post-per-day-check": { "enabled": false, "available": false },
+  "mixedSearch": { "enabled": false, "available": false },
+  "mobileDownloadRequest": { "enabled": false, "available": false },
+  "multiDeviceLogin": { "enabled": false, "available": false },
+  "my-learning": { "enabled": false, "available": false },
+  "myGrade": { "enabled": false, "available": false },
+  "openDiscussionForum": { "enabled": false, "available": false },
+  "pinFeatures": { "enabled": false, "available": false },
+  "playlistShareDisabled": { "enabled": false, "available": false },
+  "pointsApprove": { "enabled": false, "available": false },
+  "publicProfile": { "enabled": false, "available": false },
+  "qnaInnerHtml": { "enabled": false, "available": false },
+  "qnaInnerText": { "enabled": false, "available": false },
+  "userRating": { "enabled": false, "available": false },
+  "redirect-latest-published": { "enabled": false, "available": false },
+  "registrationExternal": { "enabled": false, "available": false },
+  "schedulo": { "enabled": false, "available": false },
+  "share": { "enabled": false, "available": false },
+  "shoppingCart": { "enabled": false, "available": false },
+  "shoppingCartV2": { "enabled": false, "available": false },
+  "showIntranetMessageDesktop": { "enabled": false, "available": false },
+  "showIntranetMobile": { "enabled": false, "available": false },
+  "showTNC": { "roles": { "some": ["show_tnc"] }, "enabled": false, "available": false },
+  "sitemap": { "enabled": false, "available": false },
+  "socialLike": { "enabled": false, "available": false },
+  "socialMediaFacebookShare": { "enabled": false, "available": false },
+  "socialMediaLinkedinShare": { "enabled": false, "available": false },
+  "socialMediaTwitterShare": { "enabled": false, "available": false },
+  "social_access_path": { "enabled": false, "available": false },
+  "social_admin": { "enabled": false, "available": false },
+  "socialadmin-filter": { "enabled": false, "available": false },
+  "spe_learner": { "enabled": false, "available": false },
+  "spe_trainer": { "enabled": false, "available": false },
+  "sponsor_admin": { "enabled": false, "available": false },
+  "survey-creation": {
+    "roles": { "some": ["admin", "survey-creator"] },
+    "enabled": false,
+    "available": false
+  },
+  "team_skill_management": { "enabled": false, "available": false },
+  "telemetryPrompt": { "enabled": false, "available": false },
+  "termsOfUser": { "enabled": false, "available": false },
+  "tourGuide": { "enabled": false, "available": false },
+  "viewGenCertificate": { "enabled": false, "available": false },
+  "webViewOnly": { "enabled": false, "available": false },
+  "winFolders": { "enabled": false, "available": false },
+  "write-blog": { "enabled": false, "available": false },
+  "badgeEnabled": { "enabled": false, "available": false },
+  "blog-search": { "enabled": false, "available": false },
+  "blogInnerHtml": { "enabled": false, "available": false },
+  "blogPipeSanitizer": { "enabled": false, "available": false },
+  "callUsers": { "enabled": false, "available": false },
+  "certificationLHub": { "enabled": false, "available": false },
+  "ckEditorForComments": { "enabled": false, "available": false },
+  "sponsorUser": { "roles": { "some": ["sponsor_user"] }, "enabled": false, "available": false },
+  "sponsorBulkUser": {
+    "roles": { "some": ["admin", "sponsor-bulk-user"] },
+    "enabled": false,
+    "available": false
+  },
+  "ADMIN": {
+    "roles": {
+      "some": [
+        "role-authorizer",
+        "admin",
+        "banner-admin",
+        "user-admin",
+        "role-admin",
+        "tnc-admin",
+        "group-admin",
+        "content-assignment-admin"
+      ]
+    },
+    "enabled": false,
+    "available": false
+  },
+  "FEEDBACK": { "groups": { "none": ["Training Unit"] }, "enabled": false, "available": false },
+  "LEARNING_ANALYTICS_V2": {
+    "roles": { "some": ["analytics_v2", "admin"] },
+    "enabled": false,
+    "available": false
+  },
+  "admin-create": {
+    "roles": { "some": ["forum-creator", "admin"] },
+    "enabled": false,
+    "available": false
+  },
+  "admin-forum": {
+    "roles": { "some": ["admin", "social", "social-admin"] },
+    "enabled": false,
+    "available": false
+  },
+  "announcementInnerHtml": { "enabled": false, "available": false },
+  "announcementInnerText": { "enabled": false, "available": false },
+  "askAuthor": { "enabled": false, "available": false },
+  "contentFeedbackNudge": { "enabled": false, "available": false },
+  "defaultFontSize": "custom-typography",
+  "disable_reorder": { "enabled": false, "available": false },
+  "documentation": {
+    "roles": { "some": ["docs-viewer", "docs-author"] },
+    "enabled": false,
+    "available": false
+  },
+  "downloadAsZip": { "enabled": false, "available": false },
+  "firstTimeSetupV2": { "enabled": false, "available": false },
+  "forumInnerText": { "enabled": false, "available": false },
+  "forumPipeSanitizer": { "enabled": false, "available": false },
+  "kb-reorder": { "enabled": false, "available": false },
+  "kb_editor": {
+    "roles": { "some": ["editor", "admin", "content-creator", "kb-curator"] },
+    "enabled": false,
+    "available": false
+  },
+  "knowledgeBoard": {
+    "roles": { "some": ["editor", "admin", "content-creator", "kb-curator"] },
+    "enabled": false,
+    "available": false
+  },
+  "live_stream": { "roles": ["live-stream"], "enabled": false, "available": false },
+  "live_stream_mob": { "roles": ["live_stream"], "enabled": false, "available": false },
+  "mailUsers": { "enabled": false, "available": false },
+  "my_skills": {
+    "roles": { "some": ["admin", "my-skills"] },
+    "enabled": false,
+    "available": false
+  },
+  "peopleSearch": { "enabled": false, "available": false },
+  "personProfile": { "enabled": false, "available": false },
+  "preRequisiteContentLocking": { "enabled": false, "available": false },
+  "profilePic": { "enabled": false, "available": false },
+  "publish": {
+    "roles": { "some": ["editor", "admin", "publisher"] },
+    "groups": { "none": ["Training Unit"] },
+    "enabled": false,
+    "available": false
+  },
+  "qna-search": { "enabled": false, "available": false },
+  "review": {
+    "roles": { "some": ["editor", "admin", "reviewer"] },
+    "groups": { "none": ["Training Unit"] },
+    "enabled": false,
+    "available": false
+  },
+  "showMobSettings": { "enabled": false, "available": false },
+  "stripOptions": { "enabled": false, "available": false },
+  "teams": { "enabled": false, "available": false },
+  "teamsCalendar": { "enabled": false, "available": false },
+  "tocAnalytics": { "enabled": false, "available": false },
+  "trainingLHub": { "enabled": false, "available": false },
+  "DOWNLOAD": { "enabled": false, "available": false },
+  "videoPlayerEnhancedAccessibility": { "enabled": true, "available": true }

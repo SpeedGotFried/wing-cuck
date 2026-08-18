@@ -1,0 +1,191 @@
+""}<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Enter Domain to load</title>
+    <style>
+      main {
+        padding: 2rem;
+        display: flex;
+        width: 100%;
+        height: 100%;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        row-gap: 2rem;
+      }
+      img {
+        width: 150px;
+        height: 150px;
+      }
+
+      body {
+        font-family: 'Roboto', sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+      .input-container {
+        position: relative;
+        margin: 20px 0;
+      }
+      .input-container input {
+        font-size: 16px;
+        padding: 10px 10px 10px 5px;
+        display: block;
+        width: 300px;
+        border: none;
+        border-bottom: 1px solid #757575;
+        background: transparent;
+      }
+      .input-container input:focus {
+        outline: none;
+      }
+      .input-container label {
+        color: #999;
+        font-size: 16px;
+        font-weight: normal;
+        position: absolute;
+        pointer-events: none;
+        left: 5px;
+        top: 10px;
+        transition: 0.2s ease all;
+      }
+      .input-container input:focus ~ label,
+      .input-container input:valid ~ label {
+        top: -20px;
+        font-size: 12px;
+        color: #00aeef;
+      }
+      .input-container .bar {
+        position: relative;
+        display: block;
+        /*width: 300px;*/
+      }
+      .input-container .bar:before,
+      .input-container .bar:after {
+        content: '';
+        height: 2px;
+        width: 0;
+        bottom: 1px;
+        position: absolute;
+        background: #00aeef;
+        transition: 0.2s ease all;
+      }
+      .input-container .bar:before {
+        left: 50%;
+      }
+      .input-container .bar:after {
+        right: 50%;
+      }
+      .input-container input:focus ~ .bar:before,
+      .input-container input:focus ~ .bar:after {
+        width: 50%;
+      }
+      .md-button {
+        display: inline-block;
+        padding: 10px 20px;
+        font-size: 16px;
+        font-weight: 500;
+        color: #fff;
+        background-color: #00aeef;
+        border: none;
+        border-radius: 4px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        text-transform: uppercase;
+        cursor: pointer;
+        transition:
+          background-color 0.3s,
+          box-shadow 0.3s;
+      }
+
+      .md-button:hover {
+        background-color: #008bbd;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+      }
+
+      .md-button:active {
+        background-color: #00aeef;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+      }
+      .button-container {
+        display: flex;
+        justify-content: flex-end;
+        padding: 1rem;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      .disabled-md-button {
+        opacity: 0.6;
+        cursor: not-allowed;
+        display: inline-block;
+        padding: 10px 20px;
+        font-size: 16px;
+        font-weight: 500;
+        color: #fff;
+        background-color: #00aeef;
+        border: none;
+        border-radius: 4px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        text-transform: uppercase;
+        transition:
+          background-color 0.3s,
+          box-shadow 0.3s;
+      }
+      #error-msg,
+      #msg {
+        font-size: 16px;
+        display: none;
+        text-align: center;
+        border-radius: 4px;
+        padding: 0.5rem 1rem;
+      }
+      #error-msg {
+        color: #d32f2f;
+        background: #ffebee;
+      }
+      #msg {
+        color: #388e3c;
+        background: #e8f5e9;
+      }
+      #app-version {
+        position: fixed;
+        top: 10px;
+        left: 14px;
+        font-size: 11px;
+        color: #999;
+        letter-spacing: 0.3px;
+      }
+    </style>
+    <script src="choose-domain.js"></script>
+  </head>
+  <body>
+    <div id="app-version"></div>
+    <main>
+      <img src="../loadingScreen/wingspan.png" alt="wingspan logo" />
+      <h1>WINGSPAN</h1>
+      <div>
+        <div
+          style="
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            column-gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+          "
+        >
+          <div class="input-container">
+            <input id="domain" name="domain-url" type="text" required />
+            <label for="domain">Enter the code or URL</label>
+            <div class="bar"></div>
+          </div>
+          <button id="submit-btn" class="md-button">Next</button>
+        </div>
+        <div id="msg"></div>
+        <div id="error-msg">Something went wrong, Please Try again!</div>
+      </div>
+    </main>
+  </body>
+</html

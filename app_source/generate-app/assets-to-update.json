@@ -1,0 +1,33 @@
+}
+{
+  "FIFA": {
+    "site-config": {
+      "location": "app/assets/app_player_and_toc_offline/assets/site-config.json",
+      "fields": {
+        "logos.app": "assets/instances/FIFA/appLogos/FIFA-RED_Logo_blue_v41736240679735.png",
+        "logos.company": "assets/instances/FIFA/appLogos/FIFA-RED_Logo_blue_v41736240679735.png",
+        "logos.appBottomNav": "assets/instances/FIFA/appLogos/FIFA-RED_Logo_blue_v41736240679735.png",
+        "logos.appTransparent": "assets/instances/FIFA/appLogos/FIFA-RED_Logo_blue_v41736240679735.png",
+        "logos.defaultContent": "assets/instances/FIFA/appLogos/FIFA-RED_Logo_blue_v41736240679735.png",
+        "details.appName": "FIFA",
+        "defaultThemeClass": "theme-blue_olympus-heart_of_ice",
+        "rootOrg": "FIFA"
+      }
+    }
+  },
+
+  "Infosys": {
+    "site-config": {
+      "location": "app/assets/app_player_and_toc_offline/assets/site-config.json",
+      "fields": {
+        "logos.app": "assets/instances/Lex/app_logos/lex-logo-transparent.svg",
+        "logos.company": "assets/instances/Lex/app_logos/lex-logo-transparent.svg",
+        "logos.appBottomNav": "assets/instances/Lex/app_logos/lex-logo-transparent.svg",
+        "logos.appTransparent": "assets/instances/Lex/app_logos/lex-logo-transparent.svg",
+        "logos.defaultContent": "assets/instances/Lex/app_logos/lex-logo-transparent.svg",
+        "details.appName": "Lex",
+        "defaultThemeClass": "theme-onsen-night_blue",
+        "rootOrg": "Infosys"
+      }
+    }
+  }

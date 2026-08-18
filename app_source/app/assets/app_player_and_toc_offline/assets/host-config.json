@@ -1,0 +1,331 @@
+}
+{
+  "cookieProConsentId": "e3994f73-f0e0-4fca-8d05-3e2e5e22e65f",
+  "defaultThemeClass": "theme-onsen-night_blue",
+  "appNameRequired": false,
+  "details": { "appName": "Lex" },
+  "fontSizes": [
+    { "scale": 0, "fontClass": "custom-typography", "baseFontSize": "14px" },
+    { "scale": 1, "fontClass": "large-custom-typography", "baseFontSize": "16px" },
+    { "scale": 2, "fontClass": "x-large-custom-typography", "baseFontSize": "18px" }
+  ],
+  "indexHtmlMeta": {
+    "xIcon": "/assets/configurations/lex.infosysapps.com/manifest/favicon.ico",
+    "icon16": "/assets/instances/Lex/fav_icons/favicon-16x16.png",
+    "icon32": "/assets/instances/Lex/fav_icons/favicon-32x32.png",
+    "maskIcon": "/assets/instances/Lex/fav_icons/safari-pinned-tab.svg",
+    "webmanifest": "/assets/configurations/lex.infosysapps.com/manifest/manifest.webmanifest",
+    "openSearchUrl": "/assets/instances/Lex/open-search.xml",
+    "themeColorMeta": "primary",
+    "appleTouchIcon57": "/assets/instances/Lex/fav_icons/apple-touch-icon-57x57.png",
+    "appleTouchIcon180": "/assets/instances/Lex/fav_icons/apple-touch-icon.png"
+  },
+  "keycloak": {
+    "key": "ws-kc-token-storage",
+    "url": "https://lex.infosysapps.com/auth",
+    "realm": "sunbird",
+    "clientId": "portal",
+    "bearerExcludedUrls": ["https://infosystechnologies.sharepoint.com"]
+  },
+  "logos": {
+    "app": "/assets/instances/Lex/app_logos/lex-logo-transparent.svg",
+    "company": "/assets/instances/Lex/app_logos/lex-logo-transparent.svg",
+    "poweredBy": "Infosys Wingspan",
+    "aboutFooter": "/assets/instances/Wingspan-Siemens/about-page/about-footer.jpg",
+    "aboutHeader": "/assets/instances/Wingspan-Siemens/about-page/about-header.jpg",
+    "developedBy": "",
+    "landingLogo": "",
+    "appTransparent": "/assets/instances/Lex/app_logos/lex-logo-transparent.svg",
+    "defaultContent": "/assets/instances/Lex/app_logos/default.png"
+  },
+  "org": ["Infosys Ltd", "Simplus"],
+  "themes": [
+    {
+      "color": {
+        "warn": "#ff2640",
+        "accent": "#aa32be",
+        "primary": "#2c79d1",
+        "primaryBackground": "#040c1c",
+        "tertiaryBackground": "#2b3c5d",
+        "secondaryBackground": "#262641"
+      },
+      "themeFile": "theme-abyss",
+      "themeName": "Abyss Theme",
+      "themeClass": "theme-abyss"
+    },
+    {
+      "color": {
+        "warn": "#ff2640",
+        "accent": "#aa32be",
+        "primary": "#0088ff",
+        "primaryBackground": "#193549",
+        "tertiaryBackground": "#122738",
+        "secondaryBackground": "#15232d"
+      },
+      "themeFile": "theme-cobalt",
+      "themeName": "Cobalt Theme",
+      "themeClass": "theme-cobalt"
+    },
+    {
+      "color": {
+        "warn": "#ff2640",
+        "accent": "#aa32be",
+        "primary": "#0088ff",
+        "primaryBackground": "#ffffff",
+        "tertiaryBackground": "#ffffff",
+        "secondaryBackground": "#f0f0f7"
+      },
+      "themeFile": "theme-light",
+      "themeName": "Light Theme",
+      "themeClass": "theme-light"
+    },
+    {
+      "color": {
+        "warn": "#ff2640",
+        "accent": "#046635",
+        "primary": "#046635",
+        "primaryBackground": "#f5f5f5",
+        "tertiaryBackground": "#ffffff",
+        "secondaryBackground": "#f0f0f7"
+      },
+      "themeFile": "theme-light-green",
+      "themeName": "Light Green Theme",
+      "themeClass": "theme-light-green"
+    },
+    {
+      "color": {
+        "warn": "#ff2640",
+        "accent": "#aa32be",
+        "primary": "#62eec7",
+        "primaryBackground": "#010028",
+        "tertiaryBackground": "#ffffff",
+        "secondaryBackground": "#f3f4ef"
+      },
+      "themeFile": "theme-onsen-night_blue",
+      "themeName": "Onsen Blue Theme",
+      "themeClass": "theme-onsen-night_blue"
+    }
+  ],
+  "navbarControlsRequired": true,
+  "newDesignAsMandatory": true,
+  "preferredLocales": [
+    { "isRTL": false, "localeCode": "de", "userFriendlyLocaleName": "German" },
+    { "isRTL": false, "localeCode": "en", "userFriendlyLocaleName": "English" },
+    { "isRTL": false, "localeCode": "es", "userFriendlyLocaleName": "Spanish" },
+    { "isRTL": false, "localeCode": "fr", "userFriendlyLocaleName": "French" },
+    { "isRTL": false, "localeCode": "fr-CA", "userFriendlyLocaleName": "French [Canada]" },
+    { "isRTL": false, "localeCode": "ja", "userFriendlyLocaleName": "Japanese" },
+    { "isRTL": false, "localeCode": "nl", "userFriendlyLocaleName": "Dutch" },
+    { "isRTL": true, "localeCode": "ar", "userFriendlyLocaleName": "Arabic" },
+    { "isRTL": false, "localeCode": "zh", "userFriendlyLocaleName": "Chinese" }
+  ],
+  "contentLocales": [
+    { "isRTL": true, "userFriendlyLanguageName": "Arabic", "languageCode": "ar" },
+    { "isRTL": false, "userFriendlyLanguageName": "Czech", "languageCode": "cs" },
+    { "isRTL": false, "userFriendlyLanguageName": "Danish", "languageCode": "da" },
+    { "isRTL": false, "userFriendlyLanguageName": "German", "languageCode": "de" },
+    { "isRTL": false, "userFriendlyLanguageName": "Greek", "languageCode": "el" },
+    { "isRTL": false, "userFriendlyLanguageName": "English", "languageCode": "en" },
+    { "isRTL": false, "userFriendlyLanguageName": "Spanish", "languageCode": "es" },
+    { "isRTL": false, "userFriendlyLanguageName": "French", "languageCode": "fr" },
+    { "isRTL": false, "userFriendlyLanguageName": "Croatian", "languageCode": "hr" },
+    { "isRTL": false, "userFriendlyLanguageName": "Hungarian", "languageCode": "hu" },
+    { "isRTL": false, "userFriendlyLanguageName": "Indonesian", "languageCode": "id" },
+    { "isRTL": false, "userFriendlyLanguageName": "Italian", "languageCode": "it" },
+    { "isRTL": false, "userFriendlyLanguageName": "Japanese", "languageCode": "ja" },
+    { "isRTL": false, "userFriendlyLanguageName": "Korean", "languageCode": "ko" },
+    { "isRTL": false, "userFriendlyLanguageName": "Dutch", "languageCode": "nl" },
+    { "isRTL": false, "userFriendlyLanguageName": "Norwegian", "languageCode": "no" },
+    { "isRTL": false, "userFriendlyLanguageName": "Polish", "languageCode": "pl" },
+    { "isRTL": false, "userFriendlyLanguageName": "Portuguese", "languageCode": "pt" },
+    { "isRTL": false, "userFriendlyLanguageName": "Russian", "languageCode": "ru" },
+    { "isRTL": false, "userFriendlyLanguageName": "Slovenian", "languageCode": "sl" },
+    { "isRTL": false, "userFriendlyLanguageName": "Swedish", "languageCode": "sv" },
+    { "isRTL": false, "userFriendlyLanguageName": "Thai", "languageCode": "th" },
+    { "isRTL": false, "userFriendlyLanguageName": "Turkish", "languageCode": "tr" },
+    { "isRTL": false, "userFriendlyLanguageName": "Chinese", "languageCode": "zh" }
+  ],
+  "trainingType": "schedulo",
+  "allowNewDesign": true,
+  "announcementForChineseUsers": null,
+  "appSetup": true,
+  "backgrounds": { "pageNavBar": { "color": "primary" }, "primaryNavBar": { "color": "primary" } },
+  "businessSite": null,
+  "customUrlAfterLogin": null,
+  "customUrlAfterTnc": null,
+  "defaultFeatureConfigs": { "error": "/assets/configurations/common/feature/error.json" },
+  "disablePidCheck": false,
+  "disableSignUp": null,
+  "failOverRetryLogic": null,
+  "fetchIp": null,
+  "forgotPasswordConfig": {
+    "local": "If you use any of the social logins to Log in to the system. Change your password there. If you are using the form on this site, click here to continue.",
+    "social": "If you use any of the social logins to Log in to the system. Change your password there. If you are using the form on this site, click here to continue.",
+    "enterprise": "If you use any of the social logins to Log in to the system. Change your password there. If you are using the form on this site, click here to continue."
+  },
+  "geoLocationAccess": null,
+  "inBuiltMobileLogin": null,
+  "isDarkMode": null,
+  "leftNavBarConfig": {
+    "top": [
+      {
+        "type": "featureButton",
+        "config": {
+          "config": { "type": "mat-icon-button" },
+          "actionBtn": {
+            "url": "/page/home",
+            "icon": "home",
+            "name": "Home",
+            "iconType": "mat-icon"
+          }
+        }
+      },
+      { "type": "featureButton", "config": { "actionBtnId": "feature_knowledgeBoard" } },
+      { "type": "featureButton", "config": { "actionBtnId": "feature_goals" } }
+    ],
+    "bottom": [
+      {
+        "url": "/app/profile/settings",
+        "name": "Settings",
+        "type": "widgetButton",
+        "config": {
+          "widgetData": {},
+          "widgetType": "actionButton",
+          "widgetSubType": "actionButtonSetting"
+        }
+      },
+      {
+        "type": "featureButton",
+        "config": {
+          "config": { "type": "mat-icon-button" },
+          "actionBtn": {
+            "url": "/app/features",
+            "icon": "apps",
+            "name": "Apps",
+            "iconType": "mat-icon"
+          }
+        }
+      },
+      {
+        "url": "/app/info",
+        "name": "Help",
+        "type": "widgetButton",
+        "config": {
+          "widgetData": {},
+          "widgetType": "actionButton",
+          "widgetSubType": "actionButtonHelp"
+        }
+      }
+    ]
+  },
+  "loginLanguageChangeAvailable": null,
+  "microsoft": {
+    "tenant": "infosystechnologies",
+    "clientId": "c6597d0b-c629-4885-a53c-44490643ddda",
+    "isConfigured": true,
+    "defaultEmailId": "lex@infosys.com",
+    "validEmailExtensions": ["@ad.infosys.com", "@infosys.com"]
+  },
+  "multipleFAQAvailable": null,
+  "newDesignGroups": null,
+  "newUserTimeFrame": null,
+  "primaryNavBarConfig": {
+    "smallScreen": {
+      "left": [
+        {
+          "type": "widgetButton",
+          "config": {
+            "widgetData": {},
+            "widgetType": "actionButton",
+            "widgetSubType": "actionButtonProfilePic"
+          }
+        }
+      ],
+      "right": [
+        {
+          "type": "featureButton",
+          "config": { "config": { "type": "card-mini" }, "actionBtnId": "feature_search" },
+          "widgetInstanceId": "home-search"
+        }
+      ]
+    },
+    "mediumScreen": {
+      "left": [],
+      "right": [
+        {
+          "type": "widgetButton",
+          "config": {
+            "widgetData": {},
+            "widgetType": "actionButton",
+            "widgetSubType": "actionButtonNotification"
+          }
+        },
+        {
+          "type": "widgetButton",
+          "config": {
+            "widgetData": {},
+            "widgetType": "actionButton",
+            "widgetSubType": "actionButtonProfilePic"
+          }
+        }
+      ]
+    },
+    "enableSearchBar": true
+  },
+  "requiresAdditionRouteForAgm": null,
+  "resetPassword": null,
+  "showNewDesignAsDefault": true,
+  "supportedOrg": null,
+  "tncRequired": true,
+  "validMailIdExtensionsForMailMe": ["ad.infosys.com", "infosys.com"],
+  "featuredApps": ["feature_playlist", "feature_goals"],
+  "rootOrg": "Infosys",
+  "defaultFontSize": "custom-typography",
+  "defaultLocale": "",
+  "isContentDownloadAvailable": true,
+  "locals": [
+    {
+      "path": "",
+      "isRTL": false,
+      "locals": ["en", "en-US"],
+      "isEnabled": true,
+      "isAvailable": true
+    },
+    { "path": "de", "isRTL": false, "locals": ["de"], "isEnabled": true, "isAvailable": true },
+    {
+      "path": "zh-CN",
+      "isRTL": false,
+      "locals": ["zh-CN"],
+      "isEnabled": true,
+      "isAvailable": true
+    },
+    { "path": "fr", "isRTL": false, "locals": ["fr"], "isEnabled": true, "isAvailable": true },
+    {
+      "path": "fr-ca",
+      "isRTL": false,
+      "locals": ["fr-ca"],
+      "isEnabled": true,
+      "isAvailable": true
+    },
+    { "path": "es", "isRTL": false, "locals": ["es"], "isEnabled": true, "isAvailable": true },
+    { "path": "ar", "isRTL": false, "locals": ["ar"], "isEnabled": true, "isAvailable": true },
+    { "path": "nl", "isRTL": false, "locals": ["nl"], "isEnabled": true, "isAvailable": true },
+    { "path": "ja", "isRTL": false, "locals": ["ja"], "isEnabled": true, "isAvailable": true }
+  ],
+  "mailIds": {
+    "default": "lex@ad.infosys.com",
+    "support": "lex-support@ad.infosys.com",
+    "contactUs": "lex@ad.infosys.com"
+  },
+  "telemetryConfig": {
+    "env": "prod",
+    "host": "",
+    "pdata": { "id": "lex-web-ui", "pid": "", "ver": "1.0.0" },
+    "object": { "ver": "1.0.0" },
+    "subApp": { "RBCP": "rbcp-web-ui" },
+    "apislug": "",
+    "channel": "Infosys",
+    "endpoint": "",
+    "batchsize": 10
+  },
+  "disableLeftNavMenuChanges": true

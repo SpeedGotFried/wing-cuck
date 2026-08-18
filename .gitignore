@@ -1,0 +1,28 @@
+# Setup files and extracted directories
+/Wingspan-3.0.1 Setup.exe
+/app_extracted/
+/extracted_setup/
+
+# Local node executable
+/app_source/node-v18.16.0-win-x64/
+
+# Patcher output binaries (uploaded to GitHub Releases instead)
+/app_source/wingspan-patcher.exe
+/app_source/patcher-dist.js
+/wingspan-patcher.exe
+/app_source/patcher/output/
+/app_source/patcher/output48/
+/app_source/patcher/PatcherProject/bin/
+/app_source/patcher/PatcherProject/obj/
+/app_source/patcher/main_b64.txt
+
+# Node dependencies and build artifacts
+**/node_modules/
+/app_source/out/
+/app_source/dist/
+/app_source/temp_files/
+/app_source/electron_packa/
+
+# OS specific files
+.DS_Store
+Thumbs.db

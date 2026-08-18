@@ -1,0 +1,26 @@
+t};<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <!--
+    FE-7: Content-Security-Policy (defense-in-depth for the local shell UI).
+    - No inline/remote scripts: script-src 'self' blocks injected <script> XSS.
+    - style-src allows 'unsafe-inline' because Tailwind/shadcn + Vite inject <style> tags.
+    - connect-src keeps ws/wss for the Vite dev HMR socket; harmless in production.
+    The exam itself runs in a separate WebContentsView, not in this renderer.
+  -->
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' ws: wss: https:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'" />
+  <link rel="icon" type="image/svg+xml" href="./vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wingspan Proctor</title>
+  <script type="module" crossorigin src="./assets/index-CbGX2lM7.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-TrEQVAeJ.css">
+</head>
+
+<body>
+  <div id="root"></div>
+</body>
+
+</ht

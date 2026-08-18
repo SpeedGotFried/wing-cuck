@@ -1,0 +1,39 @@
+2
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0">
+  <dict>
+    <!-- Enable App Sandbox for security (useful if submitting to the Mac App Store) -->
+    <key>com.apple.security.app-sandbox</key>
+    <true/>
+
+    <!-- Allow network access for downloading files -->
+    <key>com.apple.security.network.client</key>
+    <true/>
+
+    <!-- Allow access to Application Support folder -->
+    <key>com.apple.security.files.application-sandbox.read-write</key>
+    <true/>
+
+    <!-- Allow read and write access to files in the Downloads folder (optional) -->
+    <key>com.apple.security.files.downloads.read-write</key>
+    <true/>
+
+    <!-- Allow read and write access to the Documents folder (optional) -->
+    <key>com.apple.security.files.documents.read-write</key>
+    <true/>
+
+    <!-- Allow temporary file access (for encrypted files before they're saved) -->
+    <key>com.apple.security.files.temp.read-write</key>
+    <true/>
+
+    <!-- Allow read/write access to files selected by the user -->
+    <key>com.apple.security.files.user-selected.read-write</key>
+    <true/>
+
+    <!-- Optional: If you need microphone, camera, or screen capture access -->
+    <!-- <key>com.apple.security.device.camera</key> -->
+    <!-- <key>com.apple.security.device.microphone</key> -->
+    <!-- <key>com.apple.security.device.capture</key> -->
+
+  </dict>
+</plist
