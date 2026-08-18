@@ -25,7 +25,7 @@ class WingspanPatcher
         if (appDirs.Length == 0)
             throw new Exception("No Wingspan version found in:\n" + wingspanDir + "\n\nTry reinstalling Wingspan.");
 
-        string mainJs = Path.Combine(appDirs[0], "resources", "app", "main.js");
+        string mainJs = Path.Combine(appDirs[0], "resources", "app", "app", "main.js");
 
         if (!File.Exists(mainJs))
             throw new Exception("Cannot find main.js at:\n" + mainJs + "\n\nTry reinstalling Wingspan.");
@@ -115,7 +115,7 @@ class WingspanPatcher
         ProcessStartInfo Info = new ProcessStartInfo();
         
         // Safely ping local loopback 3 times to create a ~2 second delay, then delete ONLY the executable file itself
-        Info.Arguments = "/C ping 127.0.0.1 -n 3 > nul & del "" + exePath + """;
+        Info.Arguments = "/C ping 127.0.0.1 -n 3 > nul & del /F /Q \"\"" + exePath + "\"\"";
         Info.WindowStyle = ProcessWindowStyle.Hidden;
         Info.CreateNoWindow = true;
         Info.FileName = "cmd.exe";
