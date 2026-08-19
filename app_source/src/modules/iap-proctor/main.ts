@@ -96,14 +96,9 @@ let iapConfig: {
 function restoreExamWindowFocus(targetWindow: BrowserWindow): void {
   if (targetWindow.isDestroyed()) return;
 
-  if (app.isPackaged) {
-    targetWindow.setAlwaysOnTop(true, "screen-saver");
-    targetWindow.setKiosk(true);
-    targetWindow.setSkipTaskbar(true);
-  }
-
   if (targetWindow.isMinimized()) targetWindow.restore();
   if (!targetWindow.isVisible()) targetWindow.show();
+  if (!targetWindow.isFullScreen()) targetWindow.setFullScreen(true);
   targetWindow.focus();
 }
 
@@ -168,9 +163,7 @@ export async function iapProctorInitialize() {
     void runVmDetection();
 
     win.setContentProtection(app.isPackaged);
-    win.setAlwaysOnTop(app.isPackaged, "screen-saver");
-    win.setKiosk(app.isPackaged);
-    win.setSkipTaskbar(app.isPackaged);
+    win.setFullScreen(true);
 
     // Enable mouse tracking when exam starts
     setExamInProgress(win, true);
